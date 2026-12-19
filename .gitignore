@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+data/
+opendata/
+skillcorner-opendata/
+outputs/
+clean_outputs/
+*.executed.ipynb
+*.csv
+*.jsonl
+*.parquet
+*.log
