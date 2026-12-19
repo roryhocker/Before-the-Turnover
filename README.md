@@ -1,8 +1,9 @@
 # Before the Turnover
 
-### Quantifying Defensive Positioning and Counterattack Vulnerability in Professional Soccer
+**Quantifying Defensive Positioning and Counterattack Vulnerability in Professional Soccer**
 
-**Rory Hocker | SkillCorner Analytics Cup 2027 — Research Track**
+Rory Hocker  
+SkillCorner Analytics Cup 2027
 
 ## Research question
 
@@ -25,7 +26,7 @@ Using leave-one-match-out validation, ridge regression models were evaluated. En
 ## Results
 
 | Out-of-sample metric | Baseline | Enhanced |
-|---|---:|---:|
+| --- | ---: | ---: |
 | MAE (metres; lower is better) | 13.681 | 13.275 |
 | R² | 0.082 | 0.124 |
 | High-progression turnovers identified among 116 reviewed | 43 | 52 |
@@ -43,7 +44,7 @@ Based on the held-out predictions, turnovers in each team-match were ordered and
 
 The model correctly identified examples of high and low progression but also made errors. It estimated progression of 33.9 m when the ball moved only 2.6 m. In another high-progression event, the model estimated 11.9 m when the ball actually moved 38.1 m. In this event, 10 goal-side outfield players failed to stop the advance. When assessing instances like this, tactically oriented qualitative analysis should complement score interpretation.
 
-![Four tactical turnover case studies from held-out matches.](figures/tactical_case_studies.png)
+![Four held-out tactical case studies](figures/tactical_case_studies.png)
 
 *Figure 1. Four held-out examples with the team losing ball possession in blue and the gaining team in red. Yellow trajectories represent ball movement. Predicted and actual progression are measured in meters.*
 
@@ -55,6 +56,6 @@ This study describes a method of evaluating defense within a match to use as fee
 
 ## Reproduction and data
 
-The public data can be acquired on its own from [SkillCorner Open Data](https://github.com/SkillCorner/opendata). For reproduction, follow the steps in [REPRODUCE.md](REPRODUCE.md). The source dataset is not redistributed here. A clean-environment run reproduced the prediction dataset and coaching-review results; see [REPRODUCTION_RESULTS.md](REPRODUCTION_RESULTS.md).
+The public data can be acquired on its own from [SkillCorner Open Data](https://github.com/SkillCorner/opendata). For reproduction, follow the steps in [REPRODUCE.md](REPRODUCE.md). The source dataset is not redistributed here.
 
 I used AI in code development, debugging and writing this manuscript.
